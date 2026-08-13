@@ -1,0 +1,38 @@
+{
+    "EMAIL": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "PHONE": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "PERSON": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "COMPANY": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "ADDRESS": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "DOB": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "SSN": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "CREDIT_CARD": {
+        "enabled": true,
+        "action": "REPLACE"
+    },
+    "IP": {
+        "enabled": true,
+        "action": "REPLACE"
+    }
+}

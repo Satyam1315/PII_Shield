@@ -1,0 +1,61 @@
+============================================================
+             PII REDACTION TOOL - EVALUATION REPORT
+============================================================
+
+1. EVALUATION APPROACH
+------------------------------------------------------------
+The system was evaluated using 5 controlled test cases
+containing 19 manually identified PII entities.
+
+The test cases covered:
+- Full names
+- Email addresses
+- Phone numbers
+- Company names
+- Physical addresses
+- Dates of birth
+- Identifiers
+- Credit card numbers
+- IP addresses
+
+The detected PII was compared with the expected PII to
+calculate True Positives, False Positives, and False
+Negatives.
+
+
+2. EVALUATION RESULTS
+------------------------------------------------------------
+Expected PII       : 19
+Detected PII       : 12
+True Positives     : 10
+False Positives    : 2
+False Negatives    : 9
+
+Precision          : 83.33%
+Recall             : 52.63%
+Accuracy           : 47.62%
+
+
+3. ANALYSIS
+------------------------------------------------------------
+The system achieved a precision of 83.33%, indicating that
+most detected PII entities were correctly identified.
+
+The recall of 52.63% shows that some PII instances were not
+detected, particularly unusual phone numbers and identifiers.
+
+The false positives were reviewed to identify cases where
+non-PII information was incorrectly detected.
+
+
+4. CONCLUSION
+------------------------------------------------------------
+The hybrid Regex + spaCy NER + rule-based approach successfully
+detects several types of PII.
+
+The main area for future improvement is recall. Additional
+patterns and rules can be added to handle more PII formats
+and improve detection coverage.
+
+
+============================================================

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+output/
+audit_report.json
+
+input/
+
+test_detector.py
+test_risk.py

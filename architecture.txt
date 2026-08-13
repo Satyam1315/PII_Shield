@@ -1,0 +1,28 @@
+                    PII SHIELD
+                        │
+                        ↓
+                  DOCX Document
+                        │
+                        ↓
+                  PII Detector
+                  /     |      \
+               Regex   NER    Rules
+                 │      │       │
+                 └──────┼───────┘
+                        ↓
+                  Confidence
+                        ↓
+                  Risk Engine
+                        │
+          ┌─────────────┼─────────────┐
+          ↓             ↓             ↓
+       REDACT         REVIEW         KEEP
+          │             │
+          ↓             ↓
+      Faker Data     Human Review
+          │
+          └─────────────┐
+                        ↓
+                 Redacted DOCX
+                        +
+                  Audit Report
